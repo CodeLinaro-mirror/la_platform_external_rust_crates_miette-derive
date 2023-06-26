@@ -1,0 +1,19 @@
+name: "miette-derive"
+description: "Derive macros for miette. Like `thiserror` for Diagnostics."
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/miette-derive"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/miette-derive/miette-derive-5.9.0.crate"
+  }
+  version: "5.9.0"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2023
+    month: 6
+    day: 12
+  }
+}
