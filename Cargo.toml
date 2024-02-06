@@ -12,7 +12,7 @@
 [package]
 edition = "2018"
 name = "miette-derive"
-version = "5.9.0"
+version = "5.10.0"
 authors = ["Kat Marchán <kzm@zkat.tech>"]
 description = "Derive macros for miette. Like `thiserror` for Diagnostics."
 license = "Apache-2.0"
