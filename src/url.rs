@@ -87,9 +87,9 @@ impl Url {
                         let item_path = format!("enum.{}.html#variant.{}", enum_name, ident);
                         let args = quote! {
                             ,
-                            crate_name="miette-derive",
-                            crate_version="5.10.0",
-                            mod_name="miette-derive".replace('-', "_"),
+                            crate_name=env!("CARGO_PKG_NAME"),
+                            crate_version=env!("CARGO_PKG_VERSION"),
+                            mod_name=env!("CARGO_PKG_NAME").replace('-', "_"),
                             item_path=#item_path
                         };
                         (pat, fmt, args)
@@ -120,9 +120,9 @@ impl Url {
                 let item_path = format!("struct.{}.html", struct_name);
                 let args = quote! {
                     ,
-                    crate_name="miette-derive",
-                    crate_version="5.10.0",
-                    mod_name="miette-derive".replace('-', "_"),
+                    crate_name=env!("CARGO_PKG_NAME"),
+                    crate_version=env!("CARGO_PKG_VERSION"),
+                    mod_name=env!("CARGO_PKG_NAME").replace('-', "_"),
                     item_path=#item_path
                 };
                 (pat, fmt, args)
